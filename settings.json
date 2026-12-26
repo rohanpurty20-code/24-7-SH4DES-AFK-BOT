@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "shades.mcserv.world",
+    "ip": "us.freegamehost.xyz",
     "port": 4677,
     "version": "1.20.1",
     "try-creative": false
